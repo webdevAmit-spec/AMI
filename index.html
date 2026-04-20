@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>Street Pulse 2D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="hud">
+    <div>HP: <span id="hp">100</span></div>
+    <div>Cash: $<span id="cash">0</span></div>
+    <div>Heat: <span id="heat">0</span></div>
+    <div>Mission: <span id="mission">Loading…</span></div>
+  </div>
+
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <div id="controls">
+    <div id="stickArea">
+      <div id="stickBase"></div>
+      <div id="stickKnob"></div>
+    </div>
+    <div id="actionButtons">
+      <button id="btnShoot">Fire</button>
+      <button id="btnEnter">Use</button>
+      <button id="btnBoost">Boost</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
